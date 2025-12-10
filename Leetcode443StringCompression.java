@@ -1,6 +1,6 @@
 package org.com;
 
-
+import java.util.Arrays;
 public class Leetcode443StringCompression {
 	
 	    public static int compress(char[] arr) {
@@ -36,3 +36,4 @@ public class Leetcode443StringCompression {
 	    System.out.println(compress(arr));;
 		}
 }
+
